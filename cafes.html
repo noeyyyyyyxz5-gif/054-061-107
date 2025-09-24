@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>10 คาเฟ่เมืองกำแพงเพชร</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sriracha&display=swap" rel="stylesheet">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Mali:wght@700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Sriracha', sans-serif;
+    background-color: #f5f0e6;
+    color: #5a3e36;
+    min-height: 100vh;
+    
+  }
+
+  header {
+    background-color: #d9b493;
+    color: white;
+    padding: 1.4rem 2rem;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(96,72,56,0.4);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Mali', cursive;
+  }
+
+  .header-title { font-size: 2.6rem; flex: 1; }
+
+  
+ .contact-btn {
+  background-color: #ffffff;
+  color: #4d1212;
+  padding: 1rem 2rem; /* ลดขนาดลง */
+  font-size: 0.9rem;    /* ลดตัวอักษรลง */
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+  font-family: 'Mali', cursive;
+}
+
+.contact-btn:hover { 
+  background-color: #5a3e36; 
+  color: white; 
+}
+
+
+
+  
+
+  main {
+    max-width: 900px;
+    margin: 2rem auto 3rem;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.6rem;
+  }
+
+  article.cafe-card {
+    background-color: #fef9f2;
+    border-radius: 16px;
+    padding: 1.6rem 1.6rem 2rem 1.6rem;
+    box-shadow: 0 6px 18px rgba(90,62,54,0.15);
+    border-left: 8px solid #a77b5a;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    color: #5a3e36;
+    display: flex;
+    flex-direction: column;
+  }
+
+  article.cafe-card:nth-child(even) { border-left-color: #7e5f44; }
+
+  article.cafe-card:hover,
+  article.cafe-card:focus-within {
+    box-shadow: 0 10px 28px rgba(90,62,54,0.3);
+    transform: translateY(-5px);
+    outline: none;
+  }
+
+  .cafe-image {
+    width: 100%;
+    height: 180px;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+  }
+
+  article.cafe-card h2 {
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    font-size: 1.3rem;
+  }
+
+  article.cafe-card p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0.3rem 0;
+  }
+
+  article.cafe-card strong { font-weight: 700; }
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #a77b5a;
+    color: white;
+  }
+
+  
+  
+
+  @media (max-width: 480px) {
+    main { grid-template-columns: 1fr; }
+  }
+
+.header-title {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #000000, #000000, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glow 3s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  from { text-shadow: 0 0 8px rgba(255,180,100,0.6); }
+  to { text-shadow: 0 0 20px rgba(255,120,50,0.9); }
+}
+
+
+</style>
+</head>
+
+<body>
+<header>
+  <span class="header-title">10 คาเฟ่ในเมืองกำแพงเพชร</span>
+  
+  <div style="position: absolute; right: 20px; display: flex; gap: 10px;">
+    <a href="about.html" class="contact-btn" style="background-color:#f8f5f1;">เกี่ยวกับเรา</a>
+    <a href="contact.html" class="contact-btn">ติดต่อ</a>
+  </div>
+</header>
+
+
+<main>
+  <a href="cafe1.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://img.wongnai.com/p/1920x0/2021/01/04/992180b095494b29b8d28611cea5850e.jpg" alt="Tim Cafe'" class="cafe-image" />
+      <h2>1. Tim Cafe' </h2>
+      <p><strong>ที่ตั้ง:</strong> Tim Cafe 441/4 ถนน เทศา 1 Nai Mueang, Mueang Kamphaeng Phet District, Kamphaeng Phet 62000</p>
+      <p><strong>เวลา:</strong> 08:00–17:00 น.</p>
+      <p><strong>โทร:</strong> 083-161-3803</p>
+    </article>
+  </a>
+
+  <!-- cafe2 -->
+  <a href="cafe2.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://img.wongnai.com/p/1248x0/2020/11/17/fc15588e25ca4c368eee849e4ec0b60e.jpg" alt="Mango House Cafe & Restaurant" class="cafe-image" />
+      <h2>2. Mango House Cafe & Restaurant</h2>
+      <p><strong>ที่ตั้ง:</strong> 47/17 แมงโก้ เฮ้าส์ คาเฟ่, บ้านวังยาง ในเมือง เมืองกำแพงเพชร กำแพงเพชร </p>
+      <p><strong>เวลา:</strong> วันจันทร์ 10:00-21:00น. พุธ-อาทิตย์ 10:00-21:00 น. วันอังคารปิด </p>
+      <p><strong>โทร:</strong> 092‑9660991</p>
+    </article>
+  </a>
+
+  <!-- cafe3 -->
+  <a href="cafe3.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://scontent.fbkk6-2.fna.fbcdn.net/v/t39.30808-6/495058931_1514978009715843_6319077561465890147_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gNWfeyDWJAAQ7kNvwFc9uHp&_nc_oc=AdkTv93bowPR_ZJk5nTWf3qmFggiBEm-V67KS0gA8W9HOwZuB4uO9mGOb5EdZ0vw6-s&_nc_zt=23&_nc_ht=scontent.fbkk6-2.fna&_nc_gid=VZQVBbfuv8cW8p-y1bl3Vg&oh=00_AfaaKWpZtMbX8XmirHp7VL24sFC2PfgZx2CeLxUEnm31MA&oe=68C7401D" alt="โรงนาคาเฟ่" class="cafe-image" />
+      <h2>3. โรงนาคาเฟ่</h2>
+      <p><strong>ที่ตั้ง:</strong> Unnamed Road ตำบลนครชุม อำเภอเมืองกำแพงเพชร กำแพงเพชร</p>
+      <p><strong>เวลา:</strong> อาทิตย์–พฤหัสฯ 09:00–22:00 น. / ศุกร์–เสาร์ 09:00–22:30 น.</p>
+      <p><strong>โทร:</strong> 095‑4568287</p>
+    </article>
+  </a>
+
+  <!-- cafe4 -->
+  <a href="cafe4.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://www.fun-d.net/wp-content/uploads/2022/09/Kyoto-Shi-Cafe-5.jpg" alt="kyoto shi cafe" class="cafe-image" />
+      <h2>4. kyoto shi cafe</h2>
+      <p><strong>ที่ตั้ง:</strong> 35/5 , ถนนราษฎร์รวมใจ ในเมือง เมืองกำแพงเพชร กำแพงเพชร </p>
+      <p><strong>เวลา:</strong> 09:00 - 19:00 น.</p>
+      <p><strong>โทร:</strong> 080 459 2961</p>
+    </article>
+  </a>
+
+  <!-- cafe5 -->
+  <a href="cafe5.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://scontent.fbkk10-1.fna.fbcdn.net/v/t1.6435-9/159709406_244564683976514_3323061271040104278_n.jpg?_nc_cat=108&cb=99be929b-7bdcbe47&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wy4Zj-z_CqoQ7kNvwFZRGlY&_nc_oc=AdnWRhdEa0ZUzQM8fIvhIxHTbqVdH_J7TajCsSddawlKQGTRnxhrXda9y9tq2C4AAzg&_nc_zt=23&_nc_ht=scontent.fbkk10-1.fna&_nc_gid=j_lL4H__hyJDBnY8NPse1w&oh=00_AfXGkQWoB1H-CI5lwsD8xvuXN2gJasDtu7QH8P0QogMNsQ&oe=68CA23F3" alt="ท่าน้ำคาเฟ่ (Tha-Nam Cafe')" class="cafe-image" />
+      <h2>5. ท่าน้ำคาเฟ่ (Tha‑Nam Cafe')</h2>
+      <p><strong>ที่ตั้ง:</strong> 50, หมู่ 2 นครชุม เมืองกำแพงเพชร กำแพงเพชร </p>
+      <p><strong>เวลา:</strong> 08:00 - 17:30 น.</p>
+      <p><strong>โทร:</strong> 066891495225</p>
+    </article>
+  </a>
+
+  <!-- cafe6 -->
+  <a href="cafe6.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://arit.kpru.ac.th/ap2/local/contents/Food_kpp/thumbs/thumb_0000.webp" alt="Banyakad Cafe' & Restaurant (Banyakad Cafe)" class="cafe-image" />
+      <h2>6. Banyakad Cafe' & Restaurant (Banyakad Cafe)</h2>
+      <p><strong>ที่ตั้ง:</strong> เกาะแขก1 ซอย5 เทศบาลเมืองกำแพงเพชร 62000</p>
+      <p><strong>เวลา:</strong> อังคาร–ศุกร์ 10:00–20:00น.</p>
+      <p><strong>โทร:</strong> 0937902888 </p>
+    </article>
+  </a>
+
+  <!-- cafe7 -->
+  <a href="cafe7.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://scontent.fbkk6-1.fna.fbcdn.net/v/t39.30808-6/481186231_609126278699218_2892563749972979750_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=07yBM5gd3NYQ7kNvwH5zZS6&_nc_oc=AdkDC10-eWxt5WWRRO3yY5OxVYoM46qQqhEal-8lLXrny7eE9A3nwKQbJ8h5t7mEdk4&_nc_zt=23&_nc_ht=scontent.fbkk6-1.fna&_nc_gid=Ey1rb0pha0YL8KVCfZqRZg&oh=00_Afbm3T5Wd0AB2b-vW5eBESacj-zEuID2TyAuX1vLc6-wew&oe=68C740D3" alt="ฌาลี " class="cafe-image" />
+      <h2>7. ฌาลี</h2>
+      <p><strong>ที่ตั้ง:</strong> 815/2, ในเมือง เมืองกำแพงเพชร กำแพงเพชร</p>
+      <p><strong>เวลา:</strong> 09:30 - 18:00 น.</p>
+      <p><strong>โทร:</strong> 0845950996, 0976539295</p>
+    </article>
+  </a>
+
+  <!-- cafe8 -->
+  <a href="cafe8.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLK2Wz9hPKGkl3nAZmLRAoJ6uAH05Xr75l3w&s" alt="ฤดูกาล Café and Bistro " class="cafe-image" />
+      <h2>8. ฤดูกาล Café and Bistro </h2>
+      <p><strong>ที่ตั้ง:</strong> 130/10, เทศบาล1 ในเมือง เมืองกำแพงเพชร กำแพงเพชร</p>
+      <p><strong>เวลา:</strong> อังคาร-อาทิตย์ 08:00 - 22:00น.</p>
+      <p><strong>โทร:</strong> 0819013264</p>
+    </article>
+  </a>
+
+  <!-- cafe9 -->
+  <a href="cafe9.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNa109iaGnC4pG962D8EThZ8PDgG7atKOJmw&s" alt="Whats Your Name Cafe" class="cafe-image" />
+      <h2>9. Whats Your Name Cafe</h2>
+      <p><strong>ที่ตั้ง:</strong> 250/53 หมู่6 ต.สระแก้ว, อำเภอเมืองกำแพงเพชร, กำแพงเพชร, 62000, ประเทศไทย</p>
+      <p><strong>เวลา:</strong> จันทร์10:00 - 19:00 พุธ - อาทิตย์ 10:00 - 19:00 น.</p>
+      <p><strong>โทร:</strong> 0808954249 </p>
+    </article>
+  </a>
+
+  <!-- cafe10 -->
+  <a href="cafe10.html" style="text-decoration: none; color: inherit;">
+    <article class="cafe-card" tabindex="0">
+      <img src="https://img.wongnai.com/p/1920x0/2015/08/01/70f824d515774b0397ca3a3c8ce0046d.jpg" alt="AMPRESSO CAFE" class="cafe-image" />
+      <h2>10. AMPRESSO CAFE</h2>
+      <p><strong>ที่ตั้ง:</strong> 658/3 ราชดำเนิน 1 กำแพงเพชร</p>
+      <p><strong>เวลา:</strong> 07:30–17:30 น.</p>
+      <p><strong>โทร:</strong> 095‑6390149</p>
+    </article>
+  </a>
+
+</main>
+
+<footer style="position: relative; background-color: #ddc1b2; text-align: center; padding: 2rem 1rem; border-top: 4px solid #fdfbfa; font-family: 'Kanit', sans-serif; box-shadow: 0 -4px 10px rgba(0,0,0,0.05);">
+  <p style="font-size: 1.2rem; color: #010101; font-weight: 700; margin-bottom: 0.8rem;">✨ พัฒนาโดย ✨</p>
+  <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+    <a href="about1.html" style="background-color:#522423; padding:0.5rem 1rem; border-radius:20px; cursor:pointer; transition: transform 0.3s; text-decoration:none; color:white;">👩‍💻 ณัฐสุดา วิเชียรรัตน์</a>
+    <a href="about2.html" style="background-color:#6a390d; padding:0.5rem 1rem; border-radius:20px; cursor:pointer; transition: transform 0.3s; text-decoration:none; color:white;">👩‍💻 มณีทิพย์ ถาวร</a>
+    <a href="about3.html" style="background-color:#93482dbe; padding:0.5rem 1rem; border-radius:20px; cursor:pointer; transition: transform 0.3s; text-decoration:none; color:white;">👩‍💻 รุ่งนภา ทรัพย์เพชร</a>
+  </div>
+</footer>
+
+
+<style>
+  footer a:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+</style> 
+
+
+</body>
+</html>

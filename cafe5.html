@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title> ท่าน้ำคาเฟ่ </title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
+    body {
+      font-family: 'Kanit', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f2eb;
+      color: #5a4033;
+      position: relative;
+      min-height: 100vh;
+    }
+    header {
+       background-color: #5a4033;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 3rem;
+      position: relative;
+    }
+    
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    .cover-img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 2rem;
+      color: #7d5d47;
+    }
+    .menu-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .menu-item {
+      width: calc(25% - 1rem); /* 4 เมนูต่อแถว */
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      text-decoration: none;
+      color: inherit;
+      cursor: default;
+      transition: transform 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .menu-item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+    }
+    .gps-link {
+      display: block;
+      margin-top: 2rem;
+      text-align: center;
+    }
+    .gps-link a {
+      background-color: #8d6e4f;
+      color: white;
+      padding: 0.8rem 1.4rem;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .back-button {
+      display: inline-block;
+      margin: 1.5rem;
+      padding: 10px 20px;
+      background-color: #a87c5f;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-family: 'Mali', cursive;
+      font-size: 1.1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      transition: 0.3s ease;
+    }
+    .back-button:hover {
+      background-color: #7b5b45;
+    }
+
+    /* --- Dropdown menu styles --- */
+    .dropdown {
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      display: inline-block;
+      z-index: 1000;
+    }
+    .dropbtn {
+      background-color: #a87c5f;
+      color: white;
+      padding: 10px 18px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background-color 0.3s ease;
+    }
+    .dropbtn:hover {
+      background-color: #4b4b2d;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f7f2eb;
+      min-width: 180px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      border-radius: 8px;
+      margin-top: 6px;
+      right: 0;
+    }
+    .dropdown-content a {
+      color: #5a4033;
+      padding: 10px 14px;
+      text-decoration: none;
+      display: block;
+      border-radius: 4px;
+    }
+    .dropdown-content a:hover {
+      background-color: #c3a580;
+      color: white;
+    }
+   .dropdown:hover > .dropbtn + .dropdown-content,
+.dropdown-content:hover {
+  display: block;
+}
+    .nav{
+      background-color: #c3a580;
+    }
+    .back-button {
+  display: inline-block;
+  margin: 1.5rem;
+  padding: 5px; /* ปรับให้รูปไม่ติดขอบ */
+  background-color: #ffffff; /* พื้นหลังขาว */
+  border-radius: 8px; 
+  border: 2px solid #000000; /* ขอบดำชัดเจน */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+}
+.back-button:hover {
+  background-color: #000000; /* พื้นหลังดำเวลา hover */
+}
+.back-button img {
+  display: block;
+  filter: grayscale(100%); /* ทำรูปขาวดำ */
+}
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <!-- ปุ่มกลับไปหน้ารวม 10 คาเฟ่ -->
+ <a href="cafes.html" class="back-button" title="หน้าหลัก"><img src="https://th.bing.com/th/id/OIP.WnK1vJs2BjGqyaFWdwdwiwHaHa?&dpr=1.3o=7&rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" height="50px"></a>
+
+<header>ท่าน้ำคาเฟ่ </header>
+
+   <div class="dropdown">
+    <button class="dropbtn">เลือกคาเฟ่อื่นๆ</button>
+    <div class="dropdown-content">
+      <a href="cafe1.html">Tim Cafe</a>
+      <a href="cafe2.html">Mango House Cafe & Restaurant</a>
+      <a href="cafe3.html">โรงนาคาเฟ่</a>
+      <a href="cafe4.html">kyoto shi cafe</a>
+      <a href="cafe5.html">ท่าน้ำคาเฟ่</a>
+      <a href="cafe6.html">Banyakad Cafe' & Restaurant</a>
+      <a href="cafe7.html">คาเฟ่ ฌาลี</a>
+      <a href="cafe8.html">ฤดูกาล Café and Bistro</a>
+      <a href="cafe9.html">Whats Your Name Cafe</a>
+      <a href="cafe10.html">AMPRESSO CAFE</a>
+    </div>
+  </div>
+</nav>
+
+
+  <main>
+    <img src="https://www.chillpainai.com/src/wewakeup/scoop/images/0028696933ad51140e77c55e7eed09d6dd507650.jpg" class="cover-img" alt="ท่าน้ำคาเฟ่" />
+<p style="font-size: 1.2rem; color: #5a4033; text-align: left; margin-top: 2rem;">
+
+  ✨   ยินดีต้อนรับสู่ ท่าน้ำคาเฟ่  ✨<br>
+  ท่าน้ำคาเฟ่ (Tha-nam Cafe) ตั้งอยู่ริมแม่น้ำบางประกงในตัวเมืองฉะเชิงเทรา บรรยากาศร้านเป็นสไตล์โฮมเมด ตกแต่งเรียบง่ายแต่มีเสน่ห์ เหมาะสำหรับการนั่งชิลล์ท่ามกลางธรรมชาติ มีทั้งโซนในร่มและเอาต์ดอร์ให้เลือกนั่ง พร้อมบริการเครื่องดื่มและขนมหวานหลากหลาย เมนูแนะนำได้แก่ สโคนแบบ Original, ไอศกรีมกะทิไข่แข็ง และ Mandarin Orange Cocoa 
+Wongnai
+ ร้านเปิดบริการทุกวัน เวลา 11:00–21:00 น.
+</p>
+    <h2>เมนูแนะนำ</h2>
+    
+</p>
+<div class="menu-list">
+  <!-- เมนูต่าง ๆ -->
+</div>
+    <div class="menu-list">
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2024/12/23/e4dbd28a317b4335ad2c5fcf509991b2.jpg" alt="ชาไต้หวัน" />
+        <p>ชาไต้หวัน</p>
+      </a> 
+      <a class="menu-item">
+        <img src="https://img.wongnai.com/p/192x192/2024/12/24/e6fdfe72b5244a8e84d1bfa4522563c4.jpg" alt="กาเเฟนม" />
+        <p>กาเเฟนม</p>
+      </a>
+      <a class="menu-item">
+        <img src="https://ak-d.tripcdn.com/images/1i60t2215db75bnsg8358_W_640_0_R5_Q80.jpg?proc=source/trip" alt="โกโก้" />
+        <p>โกโก้</p>
+      </a>
+      <a class="menu-item" >
+        <img src="https://lh4.googleusercontent.com/GHsFMaLKM1fwUy4wF9-YwqouchYN53Yj9PWEcZ_kntXmULwvsmq9vbpMLNMqEGJqdLChSFt9qQW-vngUYS_ynD_smEUD9Uvt0KA_gppTjr8za_9G7zahnpCWCPc-0N48DHsLi0k0" alt="นมสดมิ้นต์" />
+        <p>นมสดมิ้นต์</p>
+      </a>
+
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2024/12/24/494e2f5d5e444ef7978fd7421a556a47.jpg" alt="ชาเขียวมัทฉะ+มุก" />
+        <p>ชาเขียวมัทฉะ+มุก</p>
+      </a>
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2024/12/24/e61c1207ab13494a8834c71e3c3419f3.jpg" alt="ขนมปังปิ้ง" />
+        <p>ขนมปังปิ้ง</p>
+      </a>
+      
+    </div>
+
+    <div class="gps-link">
+      <a href="https://maps.app.goo.gl/HrC5UiMamqTvavq57" target="_blank">
+        📍 ดูเส้นทางใน Google Maps
+      </a>
+    </div>
+  </main>
+
+   <div style="text-align: center; margin-top: 2rem;">
+  <a href="https://www.facebook.com/people/Tha-Nam-Cafe-%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3-%E0%B8%84%E0%B8%B2%E0%B9%80%E0%B8%9F%E0%B9%88/100040267273986/" target="_blank" style="
+      display: inline-block;
+      background: linear-gradient(135deg, #5a4033, #a87c5f);
+      color: white;
+      padding: 0.8rem 1.6rem;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      font-family: 'Mali', cursive;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      margin: 0 8px;
+      transition: 0.3s ease;
+  " onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+    📘 เพจร้าน
+  </a>
+</div>
+
+
+</body> 
+</html>

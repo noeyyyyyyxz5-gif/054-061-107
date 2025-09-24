@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>บรรยากาศ คาเฟ่ </title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
+    body {
+      font-family: 'Kanit', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f2eb;
+      color: #5a4033;
+      position: relative;
+      min-height: 100vh;
+    }
+    header {
+       background-color: #5a4033;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 3rem;
+      position: relative;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    .cover-img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 2rem;
+      color: #7d5d47;
+    }
+    .menu-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .menu-item {
+      width: calc(25% - 1rem); /* 4 เมนูต่อแถว */
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      text-decoration: none;
+      color: inherit;
+      cursor: default;
+      transition: transform 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+   
+    .menu-item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+    }
+    .gps-link {
+      display: block;
+      margin-top: 2rem;
+      text-align: center;
+    }
+    .gps-link a {
+      background-color: #8d6e4f;
+      color: white;
+      padding: 0.8rem 1.4rem;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .back-button {
+      display: inline-block;
+      margin: 1.5rem;
+      padding: 10px 20px;
+      background-color: #a87c5f;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-family: 'Mali', cursive;
+      font-size: 1.1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      transition: 0.3s ease;
+    }
+    .back-button:hover {
+      background-color: #7b5b45;
+    }
+
+    /* --- Dropdown menu styles --- */
+    .dropdown {
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      display: inline-block;
+      z-index: 1000;
+    }
+    .dropbtn {
+      background-color: #a87c5f;
+      color: white;
+      padding: 10px 18px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background-color 0.3s ease;
+    }
+   .dropbtn:hover {
+      background-color: #4b4b2d;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f7f2eb;
+      min-width: 180px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      border-radius: 8px;
+      margin-top: 6px;
+      right: 0;
+    }
+    .dropdown-content a {
+      color: #5a4033;
+      padding: 10px 14px;
+      text-decoration: none;
+      display: block;
+      border-radius: 4px;
+    }
+    .dropdown-content a:hover {
+      background-color: #c3a580;
+      color: white;
+    }
+   .dropdown:hover > .dropbtn + .dropdown-content,
+.dropdown-content:hover {
+  display: block;
+}
+    .nav{
+      background-color: #c3a580;
+    }
+    .back-button {
+  display: inline-block;
+  margin: 1.5rem;
+  padding: 5px; /* ปรับให้รูปไม่ติดขอบ */
+  background-color: #ffffff; /* พื้นหลังขาว */
+  border-radius: 8px; 
+  border: 2px solid #000000; /* ขอบดำชัดเจน */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+}
+.back-button:hover {
+  background-color: #000000; /* พื้นหลังดำเวลา hover */
+}
+.back-button img {
+  display: block;
+  filter: grayscale(100%); /* ทำรูปขาวดำ */
+}
+  </style>
+</head>
+<body>
+
+  
+
+  <nav class="nav">
+  <!-- ปุ่มกลับไปหน้ารวม 10 คาเฟ่ -->
+  <a href="cafes.html" class="back-button" title="หน้าหลัก"><img src="https://th.bing.com/th/id/OIP.WnK1vJs2BjGqyaFWdwdwiwHaHa?&dpr=1.3o=7&rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" height="50px"></a>
+  
+  <header>Banyakad Cafe' & Restaurant  </header>
+
+    <!-- Dropdown เมนูเลือกคาเฟ่ -->
+   <div class="dropdown">
+    <button class="dropbtn">เลือกคาเฟ่อื่นๆ</button>
+    <div class="dropdown-content">
+      <a href="cafe1.html">Tim Cafe</a>
+      <a href="cafe2.html">Mango House Cafe & Restaurant</a>
+      <a href="cafe3.html">โรงนาคาเฟ่</a>
+      <a href="cafe4.html">kyoto shi cafe</a>
+      <a href="cafe5.html">ท่าน้ำคาเฟ่</a>
+      <a href="cafe6.html">Banyakad Cafe' & Restaurant</a>
+      <a href="cafe7.html">คาเฟ่ ฌาลี</a>
+      <a href="cafe8.html">ฤดูกาล Café and Bistro</a>
+      <a href="cafe9.html">Whats Your Name Cafe</a>
+      <a href="cafe10.html">AMPRESSO CAFE</a>
+    </div>
+  </div>
+</nav>
+
+
+  <main>
+    <img src="https://img.wongnai.com/p/1920x0/2020/10/26/f04a9a1fe546449d8b489d332c253710.jpg" class="cover-img" alt="บรรยากาศ คาเฟ่ " />
+<p style="font-size: 1.2rem; color: #5a4033; text-align: left; margin-top: 2rem;">
+
+  ✨ ยินดีต้อนรับสู่ Banyakad Cafe' & Restaurant (บรรยากาศ คาเฟ่)  ✨<br>
+ Banyakad Cafe' & Restaurant ตั้งอยู่ริมแม่น้ำปิงในตัวเมืองกำแพงเพชร บรรยากาศร้านเน้นความสงบและผ่อนคลาย มีพื้นที่กว้างขวางแบ่งเป็นหลายโซน ทั้งโซนคาเฟ่ โซนแกลเลอรี่ และโซนสำหรับทำงานหรือประชุม พร้อมพื้นที่กลางแจ้งที่ตกแต่งหลากหลายสไตล์ เหมาะสำหรับการถ่ายรูปและการพักผ่อน ร้านมีเมนูอาหารและเครื่องดื่มหลากหลาย รวมถึงกาแฟคุณภาพและขนมหวานที่น่าสนใจ อีกทั้งยังมีมุมชมวิวพระอาทิตย์ตกดินที่สวยงาม ทำให้เป็นจุดหมายยอดนิยมสำหรับผู้ที่มองหาประสบการณ์การรับประทานอาหารในบรรยากาศที่เงียบสงบและสวยงาม
+</p>
+    <h2>เมนูแนะนำ</h2>
+    
+</p>
+<div class="menu-list">
+  <!-- เมนูต่าง ๆ -->
+</div>
+    <div class="menu-list">
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2021/09/16/b68cb4cdae624fea8d920852b0c57c8e.jpg" alt="เหลาทะเล" />
+        <p>เหลาทะเล</p>
+      </a> 
+      <a class="menu-item">
+        <img src="https://img.wongnai.com/p/1920x0/2020/12/02/103461da46074d7a9dc25aa525d64502.jpg" alt="สลัดกุ้งสุก" />
+        <p>สลัดกุ้งสุก</p>
+      </a>
+      <a class="menu-item">
+        <img src="https://img.wongnai.com/p/1920x0/2020/10/08/c6b36b51ac1d401ca1de5153681d4843.jpg" alt="ผัดไทยกุ้ง" />
+        <p>ผัดไทยกุ้ง</p>
+      </a>
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2022/12/29/39cc3caacd87441080a2b78fd2bbd7db.jpg" alt="พีชโซดา" />
+        <p>พีชโซดา</p>
+      </a>
+
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2022/12/29/142c5887b78644599b775ea1b5e271e7.jpg" alt="สตอเบอรรี่สมูทตี้" />
+        <p>สตอเบอรรี่สมูทตี้</p>
+      </a>
+      <a class="menu-item" >
+        <img src="https://img.wongnai.com/p/1920x0/2022/12/29/adddba7c95b74230bca5b2b0e7e92c9f.jpg" alt="ลาเต้เย็น" />
+        <p>ลาเต้เย็น</p>
+      </a>
+      
+    </div>
+
+    <div class="gps-link">
+      <a href="https://maps.app.goo.gl/xXXrKjfK8DD4RV9m8" target="_blank">
+        📍 ดูเส้นทางใน Google Maps
+      </a>
+    </div>
+  </main>
+
+   <div style="text-align: center; margin-top: 2rem;">
+  <a href="https://www.facebook.com/banyakadcafe" target="_blank" style="
+      display: inline-block;
+      background: linear-gradient(135deg, #5a4033, #a87c5f);
+      color: white;
+      padding: 0.8rem 1.6rem;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      font-family: 'Mali', cursive;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      margin: 0 8px;
+      transition: 0.3s ease;
+  " onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+    📘 เพจร้าน
+  </a>
+</div>
+
+
+</body> 
+</html>

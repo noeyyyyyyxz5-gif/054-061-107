@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>เกี่ยวกับเรา - 10 คาเฟ่เมืองกำแพงเพชร</title>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&family=Mali:wght@700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #f5f0e6;
+    color: #5a3e36;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background-color: #754822;
+    color: rgb(248, 248, 248);
+    text-align: center;
+    padding: 1.5rem;
+    font-family: 'Mali', cursive;
+    font-size: 2rem;
+    box-shadow: 0 3px 10px rgba(96,72,56,0.4);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+
+  .intro {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+  }
+
+  .team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .team-card {
+    background-color: #fef9f2;
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(90,62,54,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(184, 52, 16, 0.3);
+  }
+
+  .team-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 4px solid #d9b493;
+  }
+
+  .team-name {
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .team-role {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+    color: #7e5f44;
+  }
+
+  .team-desc {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #050100;
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #a77b5a;
+    color: white;
+    margin-top: 3rem;
+  }
+
+footer a {
+    color: #fff; /* สีขาว */
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem; /* ตัวใหญ่ขึ้น */
+    padding: 0.5rem 1rem; /* เพิ่มพื้นที่รอบตัวหนังสือ */
+    background-color: #5a3e36; /* พื้นหลังสีน้ำตาลเข้ม */
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+footer a:hover {
+    background-color: #754822; /* สีเข้มขึ้นเมื่อ hover */
+    transform: scale(1.05); /* ขยายเล็กน้อย */
+}
+
+
+  
+
+</style>
+</head>
+
+<body>
+
+<header>เกี่ยวกับเรา</header>
+
+<main>
+  <div class="intro">
+    เราเป็นบุคคลที่รักในการแนะนำคาเฟ่ในกำแพงเพชร เราต้องการให้คุณค้นหาคาเฟ่ที่ชอบได้ง่ายและสนุก
+  </div>
+
+  <div class="team-container">
+    <div class="team-card">
+      <img src="https://i.pinimg.com/736x/ac/26/1d/ac261dd0dd8b734b41495eb72c7124fe.jpg" alt="ณัฐสุดา" class="team-photo">
+      <div class="team-name">ณัฐสุดา วิเชียรรัตน์</div>
+      <div class="team-role">ออกแบบเว็บ จัดการโค้ด</div>
+      <div class="team-desc">ดูแลเรื่องการออกแบบเว็บไซต์และความสวยงามของหน้าตาเว็บทั้งหมด</div>
+       
+     
+      <a href="https://line.me/ti/p/dvQjbrJwuh" target="_blank">💬 ไลน์</a>
+    </div>
+
+    <div class="team-card">
+      <img src="https://i.pinimg.com/1200x/60/59/93/605993f1e3aa090a7ff00274290035e9.jpg" alt="มณีทิพย์" class="team-photo">
+      <div class="team-name">มณีทิพย์ ถาวร</div>
+      <div class="team-role">เขียนเนื้อหา ทำเล่มโครงงาน</div>
+      <div class="team-desc">เขียนบทความและข้อมูลคาเฟ่ทั้งหมดเพื่อให้ผู้เข้าชมเข้าใจง่าย</div>
+     
+      <a href="https://line.me/ti/p/@example3" target="_blank">💬 ไลน์</a>
+    </div>
+
+    <div class="team-card">
+      <img src="https://i.pinimg.com/736x/d0/2a/56/d02a5655a11235dbccf61232f8ea76d2.jpg" alt="รุ่งนภา" class="team-photo">
+      <div class="team-name">รุ่งนภา ทรัพย์เพชร</div>
+      <div class="team-role">จัดการรูปภาพ & SEO</div>
+      <div class="team-desc">ดูแลภาพประกอบคาเฟ่ทั้งหมด</div>
+       
+     
+      <a href="https://line.me/ti/p/Bvjojm_odW" target="_blank">💬 ไลน์</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 10 คาเฟ่ในเมืองกำแพงเพชร</p>
+  <a href="cafes.html">หน้าหลัก</a>
+</footer>
+
+</body>
+</html>

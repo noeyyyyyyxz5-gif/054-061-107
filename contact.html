@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ติดต่อเรา</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Mali&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background: linear-gradient(135deg, #fceabb, #d6c1b7);
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Nav */
+nav.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #c3a580;
+  padding: 15px 50px;
+}
+.back-button {
+  text-decoration: none;
+  color: white;
+  background-color: #a87c5f;
+  padding: 0.7rem 5rem;
+  border-radius: 25px;
+  font-family: 'Mali', cursive;
+  transition: 0.5s ease;
+  font-size: 1.5rem;
+}
+.back-button:hover { background-color: #7b5b45; }
+
+/* Header */
+h1.contact-title {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 2rem 0;
+  background: linear-gradient(135deg, #8b1c1c, #322515);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 6px rgba(90, 64, 51, 0.3);
+  animation: glow 2s infinite;
+}
+
+/* Animation glow */
+@keyframes glow {
+  0% { text-shadow: 2px 2px 6px rgba(195, 165, 128, 0.4); }
+  50% { text-shadow: 2px 2px 16px rgba(90, 64, 51, 0.8); }
+  100% { text-shadow: 2px 2px 6px rgba(195, 165, 128, 0.4); }
+}
+
+/* Form container */
+.contact-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 1rem;
+}
+
+form.contact-form {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 520px;
+  margin-bottom: 2rem;
+}
+form.contact-form label {
+  display: block; margin-bottom: 0.5rem;
+  font-weight: bold; color: #5a4033;
+  font-size: 1.1rem;
+}
+form.contact-form input,
+form.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+form.contact-form textarea { resize: vertical; height: 140px; }
+form.contact-form button {
+  display: block;
+  width: 100%;
+  background-color: #a87c5f;
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Mali', cursive;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+form.contact-form button:hover { background-color: #7b5b45; }
+
+/* ปุ่มไลน์ */
+.line-contact {
+  display: inline-block;
+  background-color: #00c300;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 15px;
+  font-family: 'Mali', cursive;
+  font-size: 1.3rem;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+.line-contact:hover { background-color: #009e00; transform: translateY(-3px); }
+
+/* ขอบคุณ */
+#thankYouMessage {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  background-color: #fff8e7;
+  border: 3px solid #a87c5f;
+  padding: 2.5rem 3.5rem;
+  border-radius: 20px;
+  text-align: center;
+  font-family: 'Mali', cursive;
+  font-size: 1.6rem;
+  color: #7d5d47;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  animation: popUp 0.5s forwards;
+}
+#thankYouMessage button {
+  margin-top: 1.2rem;
+  background-color: #a87c5f;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: 'Mali', cursive;
+  font-size: 1.1rem;
+}
+#thankYouMessage button:hover { background-color: #7b5b45; }
+
+/* Animation */
+@keyframes popUp {
+  0% { transform: translate(-50%, -50%) scale(0); opacity: 0; }
+  60% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* ลูกโป่ง */
+.balloon {
+  position: absolute;
+  width: 40px;
+  height: 50px;
+  border-radius: 50%;
+  bottom: -60px;
+  opacity: 0.9;
+  animation-name: floatUp;
+  animation-timing-function: ease-in;
+  animation-iteration-count: 1;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0;}
+  10% { opacity: 0.9;}
+  100% { transform: translateY(-150vh); opacity: 0;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="cafes.html" class="back-button">← หน้าหลัก</a>
+ 
+</nav>
+
+<h1 class="contact-title">ติดต่อเรา</h1>
+
+<div class="contact-form-container">
+  <form id="contactForm" class="contact-form" action="https://formspree.io/f/mnnbwgko" method="POST">
+    <label for="name">ชื่อของคุณ</label>
+    <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required>
+
+    <label for="email">อีเมล</label>
+    <input type="email" id="email" name="email" placeholder="กรอกอีเมลของคุณ" required>
+
+    <label for="message">ข้อความ</label>
+    <textarea id="message" name="message" placeholder="พิมพ์ข้อความของคุณ..." required></textarea>
+
+    <button type="submit">ส่งข้อความ</button>
+  </form>
+
+  <a href="https://line.me/R/ti/p/dvQjbrJwuh" target="_blank" class="line-contact">💬 แอดไลน์</a>
+</div>
+
+<div id="thankYouMessage">
+  <p>🎉 ขอบคุณสำหรับข้อความของคุณ! 🎉</p>
+  <button onclick="closeThankYou()">ปิด</button>
+</div>
+
+<script>
+const form = document.getElementById('contactForm');
+const thankYou = document.getElementById('thankYouMessage');
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const formData = new FormData(form);
+
+  fetch(form.action, {
+    method: form.method,
+    body: formData,
+    headers: { 'Accept': 'application/json' }
+  }).then(response => {
+    if (response.ok) {
+      form.reset();
+      thankYou.style.display = 'block';
+      createBalloons();
+    } else {
+      alert("เกิดข้อผิดพลาดในการส่งฟอร์ม 😢");
+    }
+  }).catch(error => {
+    alert("เกิดข้อผิดพลาดในการส่งฟอร์ม 😢");
+  });
+});
+
+function closeThankYou(){
+  thankYou.style.display = 'none';
+}
+
+// ลูกโป่ง
+function createBalloons(){
+  const colors = ['#ff7f91','#ffd67a','#a0e7e5','#b28dff','#ffb347','#77dd77'];
+  const number = 15; 
+  for(let i=0;i<number;i++){
+    const balloon = document.createElement('div');
+    balloon.classList.add('balloon');
+    balloon.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)];
+    balloon.style.left = Math.random()*90 + 'vw';
+    balloon.style.width = 30 + Math.random()*25 + 'px';
+    balloon.style.height = 40 + Math.random()*35 + 'px';
+    balloon.style.animationDuration = 3 + Math.random()*3 + 's';
+    document.body.appendChild(balloon);
+    balloon.addEventListener('animationend', () => balloon.remove());
+  }
+}
+</script>
+
+</body>
+</html>
